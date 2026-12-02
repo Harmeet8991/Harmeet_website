@@ -11,3 +11,11 @@ Welcome to my blog! Here I share my ECON 3201 assignments and projects.
 **Date:** October 8, 2026
 
 [View Assignment 1 PDF](econ_3201_a1.pdf)
+
+## ECON 3201 - Assignment 3
+
+**Date:** December 1, 2026
+
+[View Assignment 3 PDF](econ_3201_a3.pdf)
+
+[Download Assignment 3 Quarto File](econ_3201_a3.qmd)

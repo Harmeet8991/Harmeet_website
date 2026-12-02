@@ -1,6 +1,14 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - about.qmd
+    - blog.qmd
+  resources:
+    - econ_3201_a1.pdf
+    - econ_3201_a3.pdf
+    - econ_3201_a3.qmd
 
 website:
   title: "Harmeet_website"
@@ -10,7 +18,6 @@ website:
         text: Home
       - href: blog.qmd
         text: Blog
-        
 
 format:
   html:
@@ -21,4 +28,3 @@ format:
     toc: true
 
 editor: visual
-

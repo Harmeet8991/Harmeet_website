@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome to my blog! Here I share my ECON 3201 assignments and projects."
+  },
+  {
+    "objectID": "blog.html#econ-3201---assignment-1",
+    "href": "blog.html#econ-3201---assignment-1",
+    "title": "Blog",
+    "section": "ECON 3201 - Assignment 1",
+    "text": "ECON 3201 - Assignment 1\nCourse: Econometrics for Economics and Finance\nDate: October 8, 2026\nView Assignment 1 PDF"
+  },
+  {
+    "objectID": "blog.html#econ-3201---assignment-3",
+    "href": "blog.html#econ-3201---assignment-3",
+    "title": "Blog",
+    "section": "ECON 3201 - Assignment 3",
+    "text": "ECON 3201 - Assignment 3\nDate: December 1, 2026\nView Assignment 3 PDF\nDownload Assignment 3 Quarto File"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Home",
@@ -47,19 +68,5 @@
     "title": "About Me",
     "section": "Contact Information",
     "text": "Contact Information\nEmail: your email here"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Welcome to my blog! Here I share my ECON 3201 assignments and projects."
-  },
-  {
-    "objectID": "blog.html#econ-3201---assignment-1",
-    "href": "blog.html#econ-3201---assignment-1",
-    "title": "Blog",
-    "section": "ECON 3201 - Assignment 1",
-    "text": "ECON 3201 - Assignment 1\nCourse: Econometrics for Economics and Finance\nDate: October 8, 2026\nView Assignment 1 PDF"
   }
 ]
